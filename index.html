@@ -1,0 +1,409 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Garage Burger — Retirada & Delivery</title>
+  <link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="#hero" class="nav-logo">
+      <svg viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="19" cy="19" r="18" stroke="#C9900C" stroke-width="1.5"/>
+        <circle cx="19" cy="19" r="13" stroke="#C9900C" stroke-width="1" stroke-dasharray="3 2"/>
+        <text x="19" y="23" text-anchor="middle" font-family="Bebas Neue, sans-serif" font-size="10" fill="#C9900C">GB</text>
+      </svg>
+      <div class="nav-logo-text">GARAGE<span> BURGER</span></div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#como-funciona">Como Funciona</a></li>
+      <li><a href="#cardapio">Cardápio</a></li>
+      <li><a href="#pedido">Delivery</a></li>
+      <li><a href="#horarios">Horários</a></li>
+      <li><a href="#contato" class="nav-cta">Fazer Pedido</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-inner">
+      <div class="hero-badge">🍔 Retirada & Delivery — Feito na Hora</div>
+      <h1 class="hero-title">
+        <span class="gold">GARAGE</span><br>
+        <span class="outline">BURGER</span>
+      </h1>
+      <p class="hero-sub">
+        Artesanal. Intenso. Sem frescura.<br>
+        Retire no balcão ou receba em casa — sempre no ponto certo.
+      </p>
+      <div class="hero-actions">
+        <a href="#cardapio" class="btn-primary">Ver Cardápio</a>
+        <a href="#pedido" class="btn-secondary">Como Pedir →</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-line"></div>
+      scroll
+    </div>
+  </section>
+
+  <!-- COMO FUNCIONA -->
+  <section id="como-funciona">
+    <div style="max-width:1100px; margin:0 auto;">
+      <div class="section-label">Simples assim</div>
+      <h2 class="section-title">Como Fazer<br>Seu Pedido</h2>
+      <div class="divider"></div>
+      <div class="steps-grid">
+        <div class="step-card">
+          <span class="step-num">01</span>
+          <div class="step-icon">📲</div>
+          <h3>Escolha pelo App</h3>
+          <p>Monte seu burger como quiser pelo WhatsApp, iFood ou ligação. Sem fila, sem pressa.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">02</span>
+          <div class="step-icon">🔥</div>
+          <h3>Grelhado na Hora</h3>
+          <p>Cada pedido preparado do zero. Carne fresca, pão tostado, ingredientes selecionados.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">03</span>
+          <div class="step-icon">🏎️</div>
+          <h3>Retirada Rápida</h3>
+          <p>Passe no balcão e leve — rápido, embalado com carinho, pronto para você comer onde quiser.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">04</span>
+          <div class="step-icon">🛵</div>
+          <h3>Delivery Expresso</h3>
+          <p>Entregamos na sua porta em até 40 minutos. Quente, firme e exatamente como você pediu.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CARDÁPIO -->
+  <section id="cardapio">
+    <div style="max-width:1100px; margin:0 auto;">
+      <div class="menu-header">
+        <div>
+          <div class="section-label">O que temos</div>
+          <h2 class="section-title">Cardápio</h2>
+          <div class="divider" style="margin-bottom:0"></div>
+        </div>
+        <div class="menu-tabs">
+          <button class="tab-btn active" data-filter="burgers">Burgers</button>
+          <button class="tab-btn" data-filter="combos">Combos</button>
+          <button class="tab-btn" data-filter="extras">Extras</button>
+          <button class="tab-btn" data-filter="bebidas">Bebidas</button>
+        </div>
+      </div>
+
+      <div class="menu-grid" id="menuGrid">
+
+        <!-- BURGERS -->
+        <div class="menu-card visible" data-category="burgers">
+          <div class="menu-card-img">🍔</div>
+          <div class="menu-card-body">
+            <div class="menu-card-tag">Clássico</div>
+            <h3>Garage Classic</h3>
+            <p>180g de smash, queijo americano, cebola caramelizada, picles e molho especial da casa.</p>
+            <div class="menu-card-footer">
+              <div class="price"><span>R$</span> 28,90</div>
+              <button class="add-btn">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card visible" data-category="burgers">
+          <div class="menu-card-img">🥩</div>
+          <div class="menu-card-body">
+            <div class="menu-card-tag">Signature</div>
+            <h3>Black Garage</h3>
+            <p>2x smash 120g, queijo cheddar defumado, bacon crocante, alface americana e BBQ artesanal.</p>
+            <div class="menu-card-footer">
+              <div class="price"><span>R$</span> 38,90</div>
+              <button class="add-btn">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card visible" data-category="burgers">
+          <div class="menu-card-img">🌶️</div>
+          <div class="menu-card-body">
+            <div class="menu-card-tag">Hot</div>
+            <h3>Fire Smash</h3>
+            <p>180g smash, jalapeños, queijo pepper jack, maionese picante e cebola crispy.</p>
+            <div class="menu-card-footer">
+              <div class="price"><span>R$</span> 33,90</div>
+              <button class="add-btn">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card visible" data-category="burgers">
+          <div class="menu-card-img">🧀</div>
+          <div class="menu-card-body">
+            <div class="menu-card-tag">Favorito</div>
+            <h3>Triple Cheese</h3>
+            <p>180g smash, três queijos (cheddar, brie e parmesão), rúcula e geleia de pimenta.</p>
+            <div class="menu-card-footer">
+              <div class="price"><span>R$</span> 36,90</div>
+              <button class="add-btn">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- COMBOS -->
+        <div class="menu-card" data-category="combos">
+          <div class="menu-card-img">🍟</div>
+          <div class="menu-card-body">
+            <div class="menu-card-tag">Combo</div>
+            <h3>Combo Classic</h3>
+            <p>Garage Classic + batata frita crocante + refrigerante 350ml. O essencial que nunca erra.</p>
+            <div class="menu-card-footer">
+              <div class="price"><span>R$</span> 44,90</div>
+              <button class="add-btn">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="combos">
+          <div class="menu-card-img">👑</div>
+          <div class="menu-card-body">
+            <div class="menu-card-tag">Premium</div>
+            <h3>Combo Black</h3>
+            <p>Black Garage + batata rústica com alecrim + milk shake artesanal 400ml.</p>
+            <div class="menu-card-footer">
+              <div class="price"><span>R$</span> 62,90</div>
+              <button class="add-btn">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- EXTRAS -->
+        <div class="menu-card" data-category="extras">
+          <div class="menu-card-img">🥔</div>
+          <div class="menu-card-body">
+            <div class="menu-card-tag">Acompanhamento</div>
+            <h3>Batata Frita Clássica</h3>
+            <p>Porção individual de batata palito frita na hora, temperada com sal e páprica defumada.</p>
+            <div class="menu-card-footer">
+              <div class="price"><span>R$</span> 14,90</div>
+              <button class="add-btn">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="extras">
+          <div class="menu-card-img">🧅</div>
+          <div class="menu-card-body">
+            <div class="menu-card-tag">Acompanhamento</div>
+            <h3>Onion Rings</h3>
+            <p>Anéis de cebola empanados e fritos, servidos com molho ranch da casa. Irresistível.</p>
+            <div class="menu-card-footer">
+              <div class="price"><span>R$</span> 16,90</div>
+              <button class="add-btn">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- BEBIDAS -->
+        <div class="menu-card" data-category="bebidas">
+          <div class="menu-card-img">🥛</div>
+          <div class="menu-card-body">
+            <div class="menu-card-tag">Artesanal</div>
+            <h3>Milk Shake 400ml</h3>
+            <p>Baunilha, chocolate ou morango. Feito com sorvete artesanal e leite integral gelado.</p>
+            <div class="menu-card-footer">
+              <div class="price"><span>R$</span> 18,90</div>
+              <button class="add-btn">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="bebidas">
+          <div class="menu-card-img">🥤</div>
+          <div class="menu-card-body">
+            <div class="menu-card-tag">Bebida</div>
+            <h3>Refrigerante Lata</h3>
+            <p>Coca-Cola, Guaraná Antarctica ou Sprite. Bem gelada, do jeito certo.</p>
+            <div class="menu-card-footer">
+              <div class="price"><span>R$</span> 7,90</div>
+              <button class="add-btn">+</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- DELIVERY / RETIRADA -->
+  <section id="pedido">
+    <div style="max-width:1100px; margin:0 auto;">
+      <div class="section-label">Duas opções, zero complicação</div>
+      <h2 class="section-title">Retirada<br>& Delivery</h2>
+      <div class="divider"></div>
+      <div class="info-grid">
+        <div class="info-box" data-bg-text="DELIVERY">
+          <div class="info-icon">🛵</div>
+          <h3>Delivery</h3>
+          <div class="highlight">Entrega em até 40 min</div>
+          <p>Pediu, a gente entrega. Rápido, embalado adequadamente para manter o crocante e o calor certos.</p>
+          <ul class="info-list">
+            <li>Taxa de entrega a partir de R$ 5,00</li>
+            <li>Pedido mínimo de R$ 25,00</li>
+            <li>Raio de entrega: até 8km</li>
+            <li>Pagamento: PIX, cartão ou dinheiro</li>
+            <li>Acompanhe pelo WhatsApp</li>
+          </ul>
+          <br>
+          <a href="https://wa.me/5511999999999?text=Olá!%20Quero%20fazer%20um%20pedido%20delivery!" class="btn-primary" style="font-size:.82rem; padding:13px 28px;" target="_blank">Pedir pelo WhatsApp</a>
+        </div>
+        <div class="info-box" data-bg-text="RETIRADA">
+          <div class="info-icon">🏎️</div>
+          <h3>Retirada</h3>
+          <div class="highlight">Pronto em 15 min</div>
+          <p>Passe no balcão e retire seu pedido fresquinho. Sem espera na fila, sem taxa extra.</p>
+          <ul class="info-list">
+            <li>Sem taxa de retirada</li>
+            <li>Avise com antecedência pelo WhatsApp</li>
+            <li>Retire quando quiser dentro do horário</li>
+            <li>Estacionamento na rua em frente</li>
+            <li>Aceita todos os pagamentos</li>
+          </ul>
+          <br>
+          <a href="https://wa.me/5511999999999?text=Olá!%20Quero%20fazer%20um%20pedido%20para%20retirada!" class="btn-secondary" style="font-size:.82rem; padding:12px 28px;" target="_blank">Agendar Retirada</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HORÁRIOS -->
+  <section id="horarios">
+    <div style="max-width:1100px; margin:0 auto;">
+      <div class="hours-inner">
+        <div>
+          <div class="section-label">Quando estamos abertos</div>
+          <h2 class="section-title">Horários<br>de Funcionamento</h2>
+          <div class="divider"></div>
+          <p style="color:rgba(255,255,255,.5); font-size:.9rem; line-height:1.7; max-width:360px;">
+            Sempre que bater aquela fome de um bom burger, a Garage está de portas abertas — ou de balcão aberto, pra ser exato.
+          </p>
+        </div>
+        <div>
+          <div class="hours-visual" style="display:flex; flex-direction:column; gap:32px;">
+            <div class="hours-ring" style="width:220px; height:220px; margin-bottom:8px;">
+              <div class="hours-ring-inner">
+                <div class="big">18h</div>
+                <div class="small">às 23h</div>
+              </div>
+            </div>
+            <table class="hours-table">
+              <tbody>
+                <tr><td class="day">Segunda-feira</td><td class="closed">Fechado</td></tr>
+                <tr><td class="day">Terça-feira</td><td>18h – 23h</td></tr>
+                <tr><td class="day">Quarta-feira</td><td>18h – 23h</td></tr>
+                <tr><td class="day">Quinta-feira</td><td>18h – 23h</td></tr>
+                <tr><td class="day">Sexta-feira</td><td>17h – 00h</td></tr>
+                <tr><td class="day">Sábado</td><td>12h – 00h</td></tr>
+                <tr><td class="day">Domingo</td><td>12h – 22h</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section id="contato">
+    <div style="max-width:1100px; margin:0 auto;">
+      <div class="section-label">Fale com a gente</div>
+      <h2 class="section-title">Contato</h2>
+      <div class="divider"></div>
+      <div class="contact-grid">
+        <div class="contact-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Nome</label>
+              <input type="text" placeholder="Seu nome"/>
+            </div>
+            <div class="form-group">
+              <label>WhatsApp</label>
+              <input type="tel" placeholder="(11) 99999-9999"/>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Tipo de Pedido</label>
+            <select>
+              <option>Delivery</option>
+              <option>Retirada</option>
+              <option>Dúvida / Sugestão</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Mensagem ou Pedido</label>
+            <textarea placeholder="Descreva seu pedido ou sua mensagem..."></textarea>
+          </div>
+          <button class="btn-primary" style="align-self:flex-start;" onclick="alert('Mensagem enviada! Entraremos em contato pelo WhatsApp em breve. 🍔')">Enviar Mensagem</button>
+        </div>
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-item-icon">📍</div>
+            <div class="contact-item-text">
+              <h4>Endereço</h4>
+              <p>Rua Castanho Taques, 36<br>Jardim São Paulo — São Paulo, SP</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">📲</div>
+            <div class="contact-item-text">
+              <h4>WhatsApp</h4>
+              <p>(11) 99999-9999<br>Atendemos pelo app também</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">⏰</div>
+            <div class="contact-item-text">
+              <h4>Horário de Atendimento</h4>
+              <p>Ter à Sex: 18h – 23h<br>Sáb: 12h – 00h | Dom: 12h – 22h</p>
+            </div>
+          </div>
+          <div>
+            <p style="font-size:.78rem; letter-spacing:1.5px; text-transform:uppercase; color:rgba(255,255,255,.3); margin-bottom:12px;">Nos siga</p>
+            <div class="social-links">
+              <a href="#" class="social-link" title="Instagram">📸</a>
+              <a href="#" class="social-link" title="WhatsApp">💬</a>
+              <a href="#" class="social-link" title="iFood">🛵</a>
+              <a href="#" class="social-link" title="TikTok">🎵</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-logo">GARAGE <span>BURGER</span></div>
+    <p>© 2025 Garage Burger. Feito com 🔥 em São Paulo.</p>
+    <p class="footer-gold">Retirada & Delivery</p>
+  </footer>
+
+  <!-- FLOATING CTA -->
+  <a href="https://wa.me/5511999999999?text=Olá!%20Quero%20fazer%20um%20pedido!" class="float-cta" target="_blank">
+    💬 Pedir Agora
+  </a>
+
+  <!-- JS -->
+    <script src="script.js"></script>
+</body>
+</html>
